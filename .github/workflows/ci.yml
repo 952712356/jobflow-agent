@@ -4,13 +4,16 @@ on:
   push:
   pull_request:
 
+permissions:
+  contents: read
+
 jobs:
   test:
     runs-on: ubuntu-latest
     timeout-minutes: 15
     steps:
-      - uses: actions/checkout@v4
-      - uses: actions/setup-python@v5
+      - uses: actions/checkout@v6
+      - uses: actions/setup-python@v6
         with:
           python-version: "3.12"
           cache: pip
@@ -18,4 +21,4 @@ jobs:
       - run: pip install -r requirements.txt -r requirements-dev.txt
       - run: python -m compileall -q app.py src scripts tests
       - run: ruff check app.py src scripts tests
-      - run: pytest
+      - run: python -m pytest
