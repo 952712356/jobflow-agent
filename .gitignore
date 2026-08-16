@@ -1,0 +1,59 @@
+# Secrets and local configuration
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.pfx
+*.p12
+
+# Personal documents and exported archives
+*.pdf
+*.docx
+*.xlsx
+*.zip
+
+# Python environments and caches
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+
+# Local runtime data
+data/**
+!data/
+!data/chroma/
+!data/chroma/.gitkeep
+outputs/**
+!outputs/
+!outputs/.gitkeep
+logs/**
+!logs/
+!logs/.gitkeep
+*.sqlite
+*.sqlite3
+*.sqlite3-*
+*.db
+*.log
+
+# Gradio, browser and temporary state
+.gradio/
+.playwright-cli/
+.tmp-runtime-*/
+.runtime-*/
+
+# Build products
+build/
+dist/
+
+# Editors and operating systems
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db
+Desktop.ini

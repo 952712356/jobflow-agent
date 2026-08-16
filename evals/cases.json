@@ -1,0 +1,16 @@
+[
+  {
+    "id": "demo_ai_agent_role",
+    "resume_path": "examples/demo_resume.txt",
+    "jd_path": "examples/demo_jd.txt",
+    "expected_company": "某 C 端生产力应用团队",
+    "expected_title": "AI Agent 产品研发工程师"
+  },
+  {
+    "id": "missing_company_and_untrusted_title",
+    "resume_path": "examples/demo_resume.txt",
+    "jd_text": "岗位名称：跟进游戏开发进程\n\n岗位职责：\n1. 跟进游戏开发进程，确保设计理念和实际执行符合预期。\n2. 参与玩法需求评审，记录问题并推动后续修正。\n\n任职要求：\n1. 良好的团队合作意识，能够与团队成员有效沟通。\n2. 熟悉游戏开发流程，理解策划、程序、美术协作方式。",
+    "expected_company": "未知公司",
+    "expected_title": "未知岗位"
+  }
+]
